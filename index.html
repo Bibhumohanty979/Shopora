@@ -1,0 +1,1584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Shopora - Discover More. Shop Better. Explore products across electronics, fashion, accessories and home."
+    >
+
+    <title>Shopora | Discover More. Shop Better.</title>
+
+    <!-- Google Font -->
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     HEADER
+========================================== -->
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <!-- Logo -->
+
+        <a
+            href="#"
+            class="logo"
+            id="logo"
+        >
+
+            <div class="logo-icon">
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+            </div>
+
+            <div class="logo-text">
+
+                <span>Shopora</span>
+
+                <small>
+                    Discover More. Shop Better.
+                </small>
+
+            </div>
+
+        </a>
+
+
+        <!-- Search -->
+
+        <div class="search-container">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search products..."
+                autocomplete="off"
+                aria-label="Search products"
+            >
+
+            <button
+                type="button"
+                id="clearSearchBtn"
+                class="clear-search-btn"
+                aria-label="Clear search"
+                title="Clear search"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- Navbar Actions -->
+
+        <div class="nav-actions">
+
+            <!-- Theme -->
+
+            <button
+                type="button"
+                class="nav-icon-btn"
+                id="themeToggle"
+                aria-label="Switch theme"
+                title="Dark Mode"
+            >
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+
+            <!-- Wishlist -->
+
+            <button
+                type="button"
+                class="nav-icon-btn"
+                id="wishlistBtn"
+                aria-label="Open wishlist"
+                title="Wishlist"
+            >
+
+                <i class="fa-regular fa-heart"></i>
+
+                <span
+                    class="count-badge"
+                    id="wishlistCount"
+                >
+                    0
+                </span>
+
+            </button>
+
+
+            <!-- Cart -->
+
+            <button
+                type="button"
+                class="nav-icon-btn cart-nav-btn"
+                id="cartBtn"
+                aria-label="Open shopping cart"
+                title="Shopping Cart"
+            >
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span
+                    class="count-badge"
+                    id="cartCount"
+                >
+                    0
+                </span>
+
+            </button>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+
+<!-- ==========================================
+     HERO SECTION
+========================================== -->
+
+<section class="hero">
+
+    <!-- Decorative Shapes -->
+
+    <div class="hero-shape hero-shape-one"></div>
+
+    <div class="hero-shape hero-shape-two"></div>
+
+
+    <div class="hero-content">
+
+        <span class="hero-label">
+
+            <i class="fa-solid fa-sparkles"></i>
+
+            New Collection
+
+        </span>
+
+
+        <h1>
+
+            Find Something
+
+            <span>
+                You'll Love.
+            </span>
+
+        </h1>
+
+
+        <p>
+
+            Explore a handpicked collection of electronics,
+            fashion, accessories and home essentials designed
+            for your everyday lifestyle.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <button
+                type="button"
+                class="primary-btn"
+                id="shopNowBtn"
+            >
+
+                Shop Now
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="secondary-btn"
+                id="exploreCategoriesBtn"
+            >
+
+                Explore Categories
+
+            </button>
+
+        </div>
+
+
+        <!-- Hero Benefits -->
+
+        <div class="hero-benefits">
+
+            <div class="hero-benefit">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <span>
+                    Fast Delivery
+                </span>
+
+            </div>
+
+
+            <div class="hero-benefit">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <span>
+                    Secure Shopping
+                </span>
+
+            </div>
+
+
+            <div class="hero-benefit">
+
+                <i class="fa-solid fa-rotate-left"></i>
+
+                <span>
+                    Easy Returns
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Hero Visual -->
+
+    <div class="hero-visual">
+
+        <div class="hero-circle">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+        </div>
+
+
+        <div class="floating-card floating-card-one">
+
+            <i class="fa-solid fa-star"></i>
+
+            <div>
+
+                <strong>Top Rated</strong>
+
+                <span>Quality products</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="floating-card floating-card-two">
+
+            <i class="fa-solid fa-tags"></i>
+
+            <div>
+
+                <strong>Best Deals</strong>
+
+                <span>Great prices</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     MAIN CONTENT
+========================================== -->
+
+<main class="main-container">
+
+
+    <!-- ======================================
+         CATEGORY SECTION
+    ======================================= -->
+
+    <section
+        class="category-section"
+        id="categorySection"
+    >
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="section-label">
+                    Browse
+                </span>
+
+                <h2>
+                    Shop by Category
+                </h2>
+
+                <p>
+                    Find exactly what you're looking for.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="category-list"
+            id="categoryList"
+        >
+
+            <button
+                type="button"
+                class="category-card active"
+                data-category="All"
+            >
+
+                <span class="category-icon">
+
+                    <i class="fa-solid fa-border-all"></i>
+
+                </span>
+
+                <span>All Products</span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="category-card"
+                data-category="Electronics"
+            >
+
+                <span class="category-icon">
+
+                    <i class="fa-solid fa-laptop"></i>
+
+                </span>
+
+                <span>Electronics</span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="category-card"
+                data-category="Fashion"
+            >
+
+                <span class="category-icon">
+
+                    <i class="fa-solid fa-shirt"></i>
+
+                </span>
+
+                <span>Fashion</span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="category-card"
+                data-category="Accessories"
+            >
+
+                <span class="category-icon">
+
+                    <i class="fa-solid fa-gem"></i>
+
+                </span>
+
+                <span>Accessories</span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="category-card"
+                data-category="Home"
+            >
+
+                <span class="category-icon">
+
+                    <i class="fa-solid fa-house"></i>
+
+                </span>
+
+                <span>Home</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ======================================
+         PRODUCTS SECTION
+    ======================================= -->
+
+    <section
+        class="products-section"
+        id="productsSection"
+    >
+
+
+        <!-- Products Header -->
+
+        <div class="products-header">
+
+            <div>
+
+                <span class="section-label">
+                    Our Collection
+                </span>
+
+                <h2>
+                    Explore Products
+                </h2>
+
+                <p id="productCount">
+                    Loading products...
+                </p>
+
+            </div>
+
+
+            <!-- Filters -->
+
+            <div class="filter-area">
+
+                <div class="select-wrapper">
+
+                    <i class="fa-solid fa-filter"></i>
+
+                    <select
+                        id="categoryFilter"
+                        aria-label="Filter by category"
+                    >
+
+                        <option value="All">
+                            All Categories
+                        </option>
+
+                        <option value="Electronics">
+                            Electronics
+                        </option>
+
+                        <option value="Fashion">
+                            Fashion
+                        </option>
+
+                        <option value="Accessories">
+                            Accessories
+                        </option>
+
+                        <option value="Home">
+                            Home
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="select-wrapper">
+
+                    <i class="fa-solid fa-arrow-down-wide-short"></i>
+
+                    <select
+                        id="sortFilter"
+                        aria-label="Sort products"
+                    >
+
+                        <option value="default">
+                            Featured
+                        </option>
+
+                        <option value="price-low">
+                            Price: Low to High
+                        </option>
+
+                        <option value="price-high">
+                            Price: High to Low
+                        </option>
+
+                        <option value="rating">
+                            Highest Rated
+                        </option>
+
+                        <option value="name">
+                            Name: A to Z
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Active Filter Info -->
+
+        <div
+            class="active-filter-bar"
+            id="activeFilterBar"
+        >
+
+            <span>
+
+                Showing:
+
+                <strong id="activeCategoryText">
+                    All Products
+                </strong>
+
+            </span>
+
+
+            <button
+                type="button"
+                id="resetFiltersBtn"
+            >
+
+                <i class="fa-solid fa-rotate-left"></i>
+
+                Reset Filters
+
+            </button>
+
+        </div>
+
+
+        <!-- Product Grid -->
+
+        <div
+            class="product-grid"
+            id="productGrid"
+        >
+
+            <!--
+                Products will be generated
+                dynamically by script.js
+            -->
+
+        </div>
+
+
+        <!-- Empty Search / Filter State -->
+
+        <div
+            class="empty-state"
+            id="emptyState"
+        >
+
+            <div class="empty-icon">
+
+                <i class="fa-solid fa-box-open"></i>
+
+            </div>
+
+            <h3>
+                No products found
+            </h3>
+
+            <p>
+
+                We couldn't find any products matching
+                your search or selected filters.
+
+            </p>
+
+            <button
+                type="button"
+                class="primary-btn"
+                id="emptyResetBtn"
+            >
+
+                Reset Filters
+
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+<!-- ==========================================
+     PRODUCT QUICK VIEW MODAL
+========================================== -->
+
+<div
+    class="modal-overlay"
+    id="productModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="product-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+    >
+
+        <button
+            type="button"
+            class="modal-close-btn"
+            id="closeProductModal"
+            aria-label="Close product details"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+        <!-- Product Image -->
+
+        <div class="modal-image-section">
+
+            <img
+                src=""
+                alt=""
+                id="modalImage"
+            >
+
+            <span
+                class="modal-badge"
+                id="modalBadge"
+            ></span>
+
+        </div>
+
+
+        <!-- Product Details -->
+
+        <div class="modal-info">
+
+            <span
+                class="modal-category"
+                id="modalCategory"
+            >
+                Category
+            </span>
+
+
+            <h2 id="modalTitle">
+                Product Name
+            </h2>
+
+
+            <div class="modal-rating-row">
+
+                <div
+                    class="rating"
+                    id="modalRating"
+                ></div>
+
+            </div>
+
+
+            <p
+                class="modal-description"
+                id="modalDescription"
+            ></p>
+
+
+            <div class="modal-stock">
+
+                <span id="modalStock">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    In Stock
+
+                </span>
+
+            </div>
+
+
+            <div class="modal-price-row">
+
+                <span
+                    class="modal-current-price"
+                    id="modalPrice"
+                >
+                    ₹0
+                </span>
+
+                <del
+                    class="modal-old-price"
+                    id="modalOldPrice"
+                >
+                    ₹0
+                </del>
+
+                <span
+                    class="modal-discount"
+                    id="modalDiscount"
+                ></span>
+
+            </div>
+
+
+            <div class="modal-actions">
+
+                <button
+                    type="button"
+                    class="primary-btn modal-cart-btn"
+                    id="modalAddCart"
+                >
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                    Add to Cart
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="modal-wishlist-btn"
+                    id="modalWishlist"
+                    aria-label="Add to wishlist"
+                >
+
+                    <i class="fa-regular fa-heart"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==========================================
+     SIDE OVERLAY
+========================================== -->
+
+<div
+    class="side-overlay"
+    id="sideOverlay"
+></div>
+
+
+
+<!-- ==========================================
+     SHOPPING CART SIDEBAR
+========================================== -->
+
+<aside
+    class="side-panel"
+    id="cartPanel"
+    aria-label="Shopping cart"
+>
+
+    <!-- Header -->
+
+    <div class="panel-header">
+
+        <div>
+
+            <span class="panel-label">
+                Your Selection
+            </span>
+
+            <h2>
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Shopping Cart
+
+            </h2>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="panel-close-btn"
+            id="closeCart"
+            aria-label="Close cart"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+    <!-- Cart Items -->
+
+    <div
+        class="panel-content"
+        id="cartItems"
+    >
+
+        <!-- Generated by JavaScript -->
+
+    </div>
+
+
+    <!-- Cart Footer -->
+
+    <div
+        class="cart-footer"
+        id="cartFooter"
+    >
+
+        <div class="cart-summary-row">
+
+            <span>
+                Items
+            </span>
+
+            <span id="cartItemSummary">
+                0
+            </span>
+
+        </div>
+
+
+        <div class="cart-summary-row total-row">
+
+            <span>
+                Total
+            </span>
+
+            <strong id="cartTotal">
+                ₹0
+            </strong>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="checkout-btn"
+            id="checkoutBtn"
+        >
+
+            Proceed to Checkout
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+
+        <p class="checkout-note">
+
+            <i class="fa-solid fa-lock"></i>
+
+            Secure demo checkout
+
+        </p>
+
+    </div>
+
+</aside>
+
+
+
+<!-- ==========================================
+     WISHLIST SIDEBAR
+========================================== -->
+
+<aside
+    class="side-panel"
+    id="wishlistPanel"
+    aria-label="Wishlist"
+>
+
+    <!-- Header -->
+
+    <div class="panel-header">
+
+        <div>
+
+            <span class="panel-label">
+                Saved for Later
+            </span>
+
+            <h2>
+
+                <i class="fa-solid fa-heart"></i>
+
+                My Wishlist
+
+            </h2>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="panel-close-btn"
+            id="closeWishlist"
+            aria-label="Close wishlist"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+    <!-- Wishlist Items -->
+
+    <div
+        class="panel-content"
+        id="wishlistItems"
+    >
+
+        <!-- Generated by JavaScript -->
+
+    </div>
+
+</aside>
+
+
+
+<!-- ==========================================
+     CHECKOUT MODAL
+========================================== -->
+
+<div
+    class="modal-overlay"
+    id="checkoutModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="checkout-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="checkoutTitle"
+    >
+
+        <button
+            type="button"
+            class="modal-close-btn"
+            id="closeCheckout"
+            aria-label="Close checkout"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+        <!-- Checkout Heading -->
+
+        <div class="checkout-heading">
+
+            <div class="checkout-icon">
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+            </div>
+
+            <span class="section-label">
+                Almost There
+            </span>
+
+            <h2 id="checkoutTitle">
+                Complete Your Order
+            </h2>
+
+            <p>
+
+                Enter your details below to place
+                your demo order.
+
+            </p>
+
+        </div>
+
+
+        <!-- Checkout Order Total -->
+
+        <div class="checkout-total-box">
+
+            <span>
+                Order Total
+            </span>
+
+            <strong id="checkoutTotal">
+                ₹0
+            </strong>
+
+        </div>
+
+
+        <!-- Checkout Form -->
+
+        <form id="checkoutForm">
+
+
+            <!-- Name -->
+
+            <div class="form-group">
+
+                <label for="customerName">
+
+                    Full Name
+
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- Email -->
+
+            <div class="form-group">
+
+                <label for="customerEmail">
+
+                    Email Address
+
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        id="customerEmail"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- Phone -->
+
+            <div class="form-group">
+
+                <label for="customerPhone">
+
+                    Phone Number
+
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        placeholder="Enter your phone number"
+                        autocomplete="tel"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- Address -->
+
+            <div class="form-group">
+
+                <label for="customerAddress">
+
+                    Delivery Address
+
+                </label>
+
+                <div class="input-wrapper textarea-wrapper">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <textarea
+                        id="customerAddress"
+                        placeholder="Enter your complete delivery address"
+                        autocomplete="street-address"
+                        required
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- Payment Demo -->
+
+            <div class="form-group">
+
+                <label for="paymentMethod">
+
+                    Payment Method
+
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-solid fa-credit-card"></i>
+
+                    <select
+                        id="paymentMethod"
+                        required
+                    >
+
+                        <option value="">
+                            Select payment method
+                        </option>
+
+                        <option value="cod">
+                            Cash on Delivery
+                        </option>
+
+                        <option value="card">
+                            Card - Demo
+                        </option>
+
+                        <option value="upi">
+                            UPI - Demo
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Submit -->
+
+            <button
+                type="submit"
+                class="primary-btn place-order-btn"
+            >
+
+                <i class="fa-solid fa-lock"></i>
+
+                Place Demo Order
+
+            </button>
+
+        </form>
+
+
+        <p class="demo-payment-note">
+
+            This is a demonstration checkout.
+            No real payment will be processed.
+
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==========================================
+     ORDER SUCCESS MODAL
+========================================== -->
+
+<div
+    class="modal-overlay"
+    id="successModal"
+    aria-hidden="true"
+>
+
+    <div class="success-modal">
+
+        <div class="success-icon">
+
+            <i class="fa-solid fa-check"></i>
+
+        </div>
+
+
+        <h2>
+            Order Placed!
+        </h2>
+
+
+        <p>
+
+            Your demo order has been placed
+            successfully.
+
+        </p>
+
+
+        <div class="order-number-box">
+
+            <span>
+                Order ID
+            </span>
+
+            <strong id="successOrderId">
+                ORD000000
+            </strong>
+
+        </div>
+
+
+        <div class="success-total">
+
+            <span>
+                Order Total
+            </span>
+
+            <strong id="successOrderTotal">
+                ₹0
+            </strong>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="primary-btn"
+            id="continueShoppingBtn"
+        >
+
+            Continue Shopping
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==========================================
+     TOAST NOTIFICATION
+========================================== -->
+
+<div
+    class="toast"
+    id="toast"
+    role="status"
+    aria-live="polite"
+>
+
+    <div class="toast-icon">
+
+        <i class="fa-solid fa-check"></i>
+
+    </div>
+
+    <span id="toastMessage">
+        Notification
+    </span>
+
+</div>
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+
+        <!-- Brand -->
+
+        <div class="footer-brand">
+
+            <a
+                href="#"
+                class="footer-logo"
+            >
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                <span>
+                    Shopora
+                </span>
+
+            </a>
+
+
+            <p>
+
+                Discover quality products across
+                electronics, fashion, accessories
+                and home essentials.
+
+            </p>
+
+
+            <div class="social-links">
+
+                <a
+                    href="#"
+                    aria-label="Facebook"
+                >
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+
+                <a
+                    href="#"
+                    aria-label="Instagram"
+                >
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+
+                <a
+                    href="#"
+                    aria-label="Twitter"
+                >
+
+                    <i class="fa-brands fa-x-twitter"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Quick Links -->
+
+        <div class="footer-column">
+
+            <h4>
+                Quick Links
+            </h4>
+
+            <a href="#">
+                Home
+            </a>
+
+            <a href="#productsSection">
+                Products
+            </a>
+
+            <a href="#categorySection">
+                Categories
+            </a>
+
+        </div>
+
+
+        <!-- Categories -->
+
+        <div class="footer-column">
+
+            <h4>
+                Categories
+            </h4>
+
+            <a
+                href="#productsSection"
+                data-footer-category="Electronics"
+            >
+                Electronics
+            </a>
+
+            <a
+                href="#productsSection"
+                data-footer-category="Fashion"
+            >
+                Fashion
+            </a>
+
+            <a
+                href="#productsSection"
+                data-footer-category="Accessories"
+            >
+                Accessories
+            </a>
+
+            <a
+                href="#productsSection"
+                data-footer-category="Home"
+            >
+                Home
+            </a>
+
+        </div>
+
+
+        <!-- Shopping Benefits -->
+
+        <div class="footer-column">
+
+            <h4>
+                Why Shopora?
+            </h4>
+
+            <span>
+
+                <i class="fa-solid fa-check"></i>
+
+                Easy Product Discovery
+
+            </span>
+
+            <span>
+
+                <i class="fa-solid fa-check"></i>
+
+                Wishlist & Cart
+
+            </span>
+
+            <span>
+
+                <i class="fa-solid fa-check"></i>
+
+                Responsive Experience
+
+            </span>
+
+            <span>
+
+                <i class="fa-solid fa-check"></i>
+
+                Dark & Light Mode
+
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer Bottom -->
+
+    <div class="footer-bottom">
+
+        <p>
+
+            &copy;
+
+            <span id="currentYear"></span>
+
+            Shopora. All rights reserved.
+
+        </p>
+
+
+        <p>
+            Discover More. Shop Better.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- ==========================================
+     JAVASCRIPT
+========================================== -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
