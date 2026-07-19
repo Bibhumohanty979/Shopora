@@ -31,7 +31,9 @@ Built using HTML, CSS, and JavaScript. Users can explore products, search and fi
 🛠️ Technologies Used
 
 HTML5
+
 CSS3
+
 JavaScript
 
 
