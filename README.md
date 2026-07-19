@@ -14,7 +14,7 @@ Built using HTML, CSS, and JavaScript. Users can explore products, search and fi
 
 -----
 
-🛍️ Features
+# Features
 
 🔍 Product Search
 
