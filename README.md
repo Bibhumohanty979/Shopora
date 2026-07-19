@@ -12,21 +12,33 @@ Project Name: Shopora E-commerce Product Gallery
 Shopora – A modern and responsive e-commerce product gallery with search, filters, wishlist, cart, dark mode, and checkout features.
 Built using HTML, CSS, and JavaScript. Users can explore products, search and filter items, add products to their wishlist or cart, use dark mode, and experience a simple checkout system.
 
+-----
 
 🛍️ Features
 
 🔍 Product Search
+
 📂 Category Filtering
+
 💰 Price Filtering & Sorting
+
 👁️ Quick View Product Details
+
 ❤️ Wishlist Functionality
+
 🛒 Shopping Cart
+
 ➕ Cart Quantity Management
+
 💳 Checkout System
+
 🌙 Light & Dark Mode
+
 📱 Responsive Design
+
 💾 Local Storage Support
 
+----
 
 🛠️ Technologies Used
 
@@ -36,12 +48,13 @@ CSS3
 
 JavaScript
 
+-----
 
 📌 Project Purpose
 
 This project demonstrates the development of an interactive and responsive e-commerce product gallery using frontend web technologies.
 
-
+--------
 
 📸 Screenshots of Shopora are given below:-
 
