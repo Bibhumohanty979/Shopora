@@ -1,7 +1,17 @@
 # Shopora : E-Commerce Product Gallery
 
+Intern ID: CITS6090
+
+Full Name: Bibhu Kalyan Mohanty
+
+No. of Weeks: 4 Weeks
+
+Project Name: Shopora E-commerce Product Gallery
+
+
 Shopora – A modern and responsive e-commerce product gallery with search, filters, wishlist, cart, dark mode, and checkout features.
 Built using HTML, CSS, and JavaScript. Users can explore products, search and filter items, add products to their wishlist or cart, use dark mode, and experience a simple checkout system.
+
 
 🛍️ Features
 
@@ -24,6 +34,13 @@ HTML5
 CSS3
 JavaScript
 
+
+📌 Project Purpose
+
+This project demonstrates the development of an interactive and responsive e-commerce product gallery using frontend web technologies.
+
+
+
 📸 Screenshots of Shopora are given below:-
 
 ### Home Page
@@ -44,11 +61,5 @@ JavaScript
 ### Dark Mode
 <img width="1892" height="906" alt="Image" src="https://github.com/user-attachments/assets/7bc6259b-45aa-46a6-9fb2-c20412b56feb" />
 
-
-
-
-📌 Project Purpose
-
-This project demonstrates the development of an interactive and responsive e-commerce product gallery using frontend web technologies.
 
 
